@@ -1,0 +1,3 @@
+Upload the whole Mandii-birthday-v2 folder to your repository and commit.
+Test: https://nesandu00.github.io/Mandi-bday/Mandii-birthday-v2/?preview
+Send: https://nesandu00.github.io/Mandi-bday/Mandii-birthday-v2/
